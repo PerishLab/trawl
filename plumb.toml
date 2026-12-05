@@ -1,13 +1,12 @@
+[identity]
+ns = "trawl"
+
 [layout]
 
 [[layout.seat]]
 path = "crates/*"
 anchor = ["Cargo.toml"]
 note = "The trawl library crate."
-
-[[layout.seat]]
-path = "docs"
-note = "The pre-model boundary brief."
 
 [[layout.seat]]
 path = ".runseal"
